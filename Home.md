@@ -1,8 +1,4 @@
----
-title: "Home"
-description: "Welcome to the Eco Executor Documentation"
-icon: "house-blank"
----
+# Welcome to the Eco Executor Documentation
 
 ## Introduction
 
