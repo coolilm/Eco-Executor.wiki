@@ -46,3 +46,50 @@ This option has 2: toggle it, or manage it. If the user enables the **Auto execu
 ### Reset plugin keys
 
 As the text says in the [image](https://github.com/coolilm/Eco-Executor/wiki/Eco-Executor-Documentation/#eco-config), it will removes all data that was saved to every keys in the eco executor plugin.
+
+# File System
+
+## File
+
+Eco Executor provides a file system for allowing file interaction in PC.
+
+## Import from File
+
+Allows the user to import `.txt`, `.lua` , and a `.luau` file into the editor.
+
+## Execute from File
+
+Allows the user to execute the code in the file content by selecting the file in the PC.
+
+## FileStore
+
+Eco Executor also has another alternative file system, except that the saving system doesn't use a **DataStoreService.**
+
+## Save to FileStore
+
+Saves the current editing code into the file store, naming the file if the first line in the editor has
+
+```luau
+--!nameFile FileName
+```
+- The `FileName` is a placeholder name, change to whatever you like.
+
+## Import from FileStore
+
+Opens a FileStore UI to view the files saved to import to.
+
+<img width="840" height="432" alt="Screenshot2025-02-15115032" src="https://github.com/user-attachments/assets/1c9dc752-c080-4bc8-9a78-5a9b99aa98f0" />
+
+## Delete file in FileStore
+
+Deletes a file in the FileStore.
+
+## Overwriting a file in FileStore
+
+There's one more comment directive when saving the file into the FileStore
+
+```luau
+--!overwriteFile FileName
+```
+
+When there is this code in the first line, it will find a file matching the `FileName` And when it does, it will overwrite the file content with the current one.
