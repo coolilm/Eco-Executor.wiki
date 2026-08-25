@@ -196,7 +196,7 @@ isnetworkowner, is_network_owner
 
 Checks the `part` and then returns a boolean whether its networkship is set to the local player (user) or not.
 
-## Protect Gui
+### Protect Gui
 
 ```lua
 protect_gui(...: any) : () <void>
