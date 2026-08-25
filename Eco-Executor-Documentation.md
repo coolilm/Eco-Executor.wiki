@@ -93,3 +93,25 @@ There's one more comment directive when saving the file into the FileStore
 ```
 
 When there is this code in the first line, it will find a file matching the `FileName` And when it does, it will overwrite the file content with the current one.
+
+# Eco Console
+Eco Executor has a console for debugging while being undetected (Known as Eco Console)
+
+<img width="840" height="476" alt="Screenshot" src="https://github.com/user-attachments/assets/b1ddee82-cb5c-4f5c-8e39-cf82161221a9" />
+
+
+## Console input
+
+The console has its own input, so the user doesn't have to execute code to get the text get outputted to the console
+
+<img width="840" height="476" alt="Screenshot1" src="https://github.com/user-attachments/assets/0bffed9d-88df-41cb-8f0d-24ec6587bb02" />
+
+
+### Console Filters
+
+Used for filtering the outputs in the console.
+ 
+<img width="840" height="476" alt="Screenshot2" src="https://github.com/user-attachments/assets/0c9f2d8b-a832-4e29-8ba4-c048e66926ac" />
+
+
+- For more information, see the console functions.
