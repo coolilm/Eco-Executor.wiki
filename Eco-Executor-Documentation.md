@@ -25,3 +25,24 @@ Or just open the roblox studio and edit any of your existing roblox place/create
 
 **WARNING**:
   Using this on an unpublished game will make the executor unstable.
+
+# Eco Config
+
+<img width="427" height="487" alt="image" src="https://github.com/user-attachments/assets/29e490af-ae02-4433-b14c-18b35a329cc5" />
+
+
+### Injection
+
+The injection is an option which can be disabled or enabled, to toggle whether or not to initialize the eco executor when play testing.
+
+### Debug mode
+
+Self-explanatory, which, if toggled enabled, the plugin will warn about some security settings in the game settings if some settings are turned off and loadstring.
+
+### Auto execute scripts
+
+This option has 2: toggle it, or manage it. If the user enables the **Auto execute scripts**, any script that is an auto file will automatically be executed upon play testing the game. If the user wants to manage the auto files, it can be done by clicking manage on the option, then the user can import from file (**.lua**, **.luau**, **.txt** files only), or import from selection, export the auto file to the workspace (**Right-Click**), and delete the auto file (**Left-Click**).
+
+### Reset plugin keys
+
+As the text says in the [image](https://github.com/coolilm/Eco-Executor/wiki/Eco-Executor-Documentation/#eco-config), it will removes all data that was saved to every keys in the eco executor plugin.
