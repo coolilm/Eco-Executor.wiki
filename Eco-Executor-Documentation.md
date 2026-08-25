@@ -115,3 +115,26 @@ Used for filtering the outputs in the console.
 
 
 - For more information, see the console functions.
+
+# Credits
+Thanks to these people for the amazing resource.
+
+### [SQLanguage](https://github.com/3skue)
+
+Thanks for the [xAPI](https://github.com/3skue/xAPI4/)
+
+### [NiceBuild1](https://devforum.roblox.com/u/nicebuild1/summary)
+
+Thanks for the [Syntax Highlighter](https://devforum.roblox.com/t/realtime-richtext-lua-syntax-highlighting/2500399)
+
+### [12345koip](https://github.com/12345koip)
+
+Thanks for the [copyrawmetatable](https://github.com/12345koip/Luau-copyrawmetatable)
+
+### [strawbberrys](https://github.com/strawbberrys)
+
+Thanks for the [getnamecallmethod](https://github.com/strawbberrys/getnamecallmethod)
+
+### [3rdit](https://github.com/3rdit)
+
+Thanks for making [unctest](https://github.com/unified-naming-convention/NamingStandard/blob/main/UNCCheckEnv.lua) possible
