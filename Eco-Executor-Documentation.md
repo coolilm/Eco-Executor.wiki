@@ -1,5 +1,3 @@
-# Welcome to the Eco Executor Documentation
-
 ## Introduction
 
 Eco Executor is a plugin that almost replicates real roblox executors made for roblox developers to pentest/debug their game.
